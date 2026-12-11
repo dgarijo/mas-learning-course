@@ -152,6 +152,15 @@ python -m unittest discover -s tests -v
 The tests cover problem loading and organization behavior using fake agents.
 Tests do not require Ollama.
 
+## MCP server
+
+We also included a wrapper for exposing the tools as an MCP server. 
+You can run it as follows:
+
+```bash
+python -m src.run_mcp_client
+```
+
 ## Frequently Asked Questions
 
 - Why do you set up `num_predict`? The `num-predict` parameter is used to make sure the agents create enough output tokens. It is recommended to keep it by default to 15000. Otherwise the output may be cut.
