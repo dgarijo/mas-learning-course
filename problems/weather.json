@@ -1,0 +1,40 @@
+{
+  "id": "weather_clothing",
+  "description": "Recommend appropriate clothing based on tomorrow's weather.",
+  "title": "What should I wear tomorrow in Madrid?",
+  "context": {
+    "city": "Madrid",
+    "forecast_source": "Open-Meteo"
+  },
+  "requirements": [
+    "Retrieve tomorrow's weather forecast",
+    "Consider minimum and maximum temperatures",
+    "Consider precipitation probability",
+    "Consider wind speed",
+    "Recommend appropriate clothing",
+    "Explain the recommendation"
+  ],
+  "expected_output": [
+    "clothing recommendation",
+    "explanation"
+  ],
+  "constraints": [
+    "Do not invent weather information",
+    "Base the recommendation on retrieved weather data"
+  ],
+  "agents": [
+    {
+      "name": "clothing_adviser",
+      "role": "Clothing adviser",
+      "instructions": "You recommend appropriate clothing based on weather information. Use the weather tool to retrieve the forecast before making recommendations."
+    }
+  ],
+  "single_agent": {
+    "name": "clothing_adviser",
+    "role": "Clothing adviser",
+    "instructions": "You are a clothing adviser. Retrieve weather information using the available weather tool and recommend appropriate clothing. Explain your reasoning."
+  },
+  "tools": [
+    "get_weather"
+  ]
+}

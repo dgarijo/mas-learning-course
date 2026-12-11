@@ -1,0 +1,105 @@
+{
+  "id": "conference",
+  "title": "International Semantic Web Conference",
+  "description": "Plan a one-day university conference.",
+  "context": {
+    "date": "2027-04-15",
+    "attendees": 80,
+    "budget_limit_eur": 5000,
+    "rooms": [
+      {
+        "name": "Room A",
+        "capacity": 100,
+        "cost_eur": 900
+      },
+      {
+        "name": "Room KamehameHa",
+        "capacity": 90,
+        "cost_eur": 800
+      }
+      ,
+      {
+        "name": "Room Banana",
+        "capacity": 500,
+        "cost_eur": 4000
+      },
+      {
+        "name": "Room B",
+        "capacity": 50,
+        "cost_eur": 400
+      }
+    ],
+    "speakers": [
+      {
+        "name": "Dr. Rivera",
+        "availability": [
+          "09:00-10:00",
+          "11:00-12:00"
+        ],
+        "fee_eur": 1000
+      },
+      {
+        "name": "Prof. Chen",
+        "availability": [
+          "10:00-11:00",
+          "13:00-14:00"
+        ],
+        "fee_eur": 1200
+      }
+    ],
+    "catering_cost_per_person_eur": 12,
+    "required_activities": [
+      "two talks",
+      "one networking break"
+    ]
+  },
+  "requirements": [
+    "Allocate a room",
+    "Schedule two talks",
+    "Include one networking break (it can be in the same room)",
+    "Arrange catering.",
+    "Provide a budget breakdown",
+    "Provide a one-day timetable, include a lunch period"
+  ],
+  "constraints": [
+    "Room capacity must accommodate all 80 attendees",
+    "Speakers must be scheduled within their stated availability",
+    "Talks must not overlap",
+    "Speakers should not be scheduled twice",
+    "Total cost must be kept at a minimum"
+  ],
+  "expected_output": [
+    "Room allocation",
+    "Speaker schedule",
+    "Catering plan",
+    "Budget breakdown",
+    "Timetable"
+  ],
+  "manager": {
+    "name": "conference_manager",
+    "role": "Conference Manager",
+    "instructions": "Decompose the conference planning task, delegate work to specialists, integrate their outputs and produce the complete final conference schedule."
+  },
+  "agents": [
+    {
+      "name": "logistics_specialist",
+      "role": "Logistics specialist",
+      "instructions": "Focus on room suitability, catering, and operational logistics. Use the supplied facts and identify missing information."
+    },
+    {
+      "name": "schedule_specialist",
+      "role": "Scheduling specialist",
+      "instructions": "Focus on speaker availability, talk timing, breaks, and a coherent timetable. Avoid overlaps."
+    },
+    {
+      "name": "budget_specialist",
+      "role": "Budget specialist",
+      "instructions": "Focus on cost estimates, arithmetic, budget compliance, and cost-saving alternatives. Check assumptions."
+    }
+  ],
+  "single_agent": {
+    "name": "conference_planner",
+    "role": "Generalist conference planner",
+    "instructions": "Plan the conference end to end, integrating logistics, room allocation, catering, speaker scheduling, timetable, and budget. Check all stated constraints"
+  }
+}

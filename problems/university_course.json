@@ -1,0 +1,79 @@
+{
+  "id": "university_course",
+  "title": "Introduction to Responsible AI",
+  "description": "Design a university course for Master's students with software engineering experience and limited prior LLM experience.",
+  "context": {
+    "audience": "Master's students in software engineering",
+    "prior_knowledge": [
+      "programming",
+      "software architecture",
+      "basic machine learning"
+    ],
+    "limited_experience": [
+      "large language models",
+      "agent frameworks",
+      "LLM evaluation"
+    ],
+    "duration_weeks": 8,
+    "hours_per_week": 4,
+    "total_contact_hours": 32,
+    "class_size": 25,
+    "delivery": "in-person seminars and practical lab sessions",
+    "available_resources": [
+      "Python",
+      "Ollama",
+      "small local language models",
+      "student laptops"
+    ],
+    "assessment_weighting": {
+      "weekly_labs_percent": 30,
+      "group_project_percent": 40,
+      "individual_reflection_percent": 30
+    }
+  },
+  "requirements": [
+    "Define measurable learning outcomes",
+    "Create an eight-week syllabus",
+    "Include practical exercises and a group project",
+    "Introduce LLM concepts before multi-agent systems",
+    "Include responsible AI, safety, and evaluation",
+    "Explain the assessment strategy",
+    "Ensure workload is appropriate for the stated audience"
+  ],
+  "constraints": [
+    "The course must fit within 32 contact hours",
+    "The course must be suitable for Master's students with software engineering experience",
+    "Do not assume extensive prior LLM knowledge",
+    "Use tools and models that can run locally where practical"
+  ],
+  "expected_output": [
+    "Learning outcomes",
+    "Eight-week syllabus",
+    "Practical exercises",
+    "Group project",
+    "Assessment strategy",
+    "Workload plan"
+  ],
+  "agents": [
+    {
+      "name": "curriculum_designer",
+      "role": "Curriculum designer",
+      "instructions": "Design learning outcomes, progression, and alignment between outcomes, teaching activities, and assessment."
+    },
+    {
+      "name": "lab_designer",
+      "role": "Practical lab designer",
+      "instructions": "Design hands-on exercises using Python, Ollama, and small local models. Sequence activities from basic LLM use to agent organizations."
+    },
+    {
+      "name": "assessment_specialist",
+      "role": "Assessment specialist",
+      "instructions": "Design fair assessment, rubrics, workload, and evidence that students have achieved the learning outcomes."
+    }
+  ],
+  "single_agent": {
+    "name": "course_designer",
+    "role": "Generalist university course designer",
+    "instructions": "Design the course end to end, integrating learning outcomes, curriculum progression, practical labs, group project, assessment, responsible AI, and student workload."
+  }
+}
